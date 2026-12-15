@@ -5,17 +5,15 @@ public:
             return nums[0] ;
         }
         sort(nums.begin() , nums.end()) ;
-
-       int i=0 ;
-       int lim = nums.size()-2 ;
-       while(i<lim){
-        if(nums[i]!=nums[i+1]){
-            return nums[i] ;
+        int val ;
+        
+        int i=0 ;
+       while(i<nums.size()-1){
+            if(nums[i]!=nums[i+1]){
+                return nums[i] ;
+            }
+            i = i+2 ;
         }
-        else{
-            i=i+2 ;
-        }
-       }
-       return nums[nums.size()-1] ;
+        return nums[nums.size()-1] ;
     }
 };
